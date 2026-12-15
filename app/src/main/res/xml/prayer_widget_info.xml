@@ -4,4 +4,4 @@
     android:initialLayout="@layout/prayer_times_widget"
     android:resizeMode="horizontal|vertical"
     android:widgetCategory="home_screen"
-    android:description="مواقيت الصلاة لمدينة زنجبار - أبين" />
+    android:description="@string/prayer_widget_description" />
